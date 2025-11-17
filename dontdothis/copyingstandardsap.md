@@ -9,7 +9,7 @@ I understand exactly why people do it (guilty as charged). There are also partic
 
 The majority of time businesses see this as a method of cutting costs. Products may already offer similar functionality as the one described in the requested program, with a few additional features either removed or added. It's also just a common phrase you'll hear a lot, "Don't reinvent the wheel.".
 
-## And the damage is causes.
+## And the damage it causes.
 
 ### Problem 1: Redudancy
 
